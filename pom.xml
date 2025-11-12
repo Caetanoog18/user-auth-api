@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.caetano</groupId>
-	<artifactId>user-auth-api</artifactId>
+	<artifactId>user-registration</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>user-auth-api</name>
 	<description>API REST for user registration and authentication with Spring Boot and PostgreSQL</description>

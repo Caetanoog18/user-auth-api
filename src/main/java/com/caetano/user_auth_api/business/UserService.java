@@ -2,7 +2,9 @@ package com.caetano.user_auth_api.business;
 
 import com.caetano.user_auth_api.infrastructure.entities.User;
 import com.caetano.user_auth_api.infrastructure.repository.UserRepository;
+import static org.springframework.http.HttpStatus.NOT_FOUND;
 import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
 
 @Service
 public class UserService {
@@ -18,11 +20,11 @@ public class UserService {
 
     public User findByEmail(String email){
         return repository.findByEmail(email).orElseThrow(
-                () -> new RuntimeException("Email not found")
+                () -> new ResponseStatusException(NOT_FOUND,"Email not found")
         );
-    }
+}
 
-    public void deleteByEmail(String email){
+public void deleteByEmail(String email){
         repository.deleteByEmail(email);
     }
 
